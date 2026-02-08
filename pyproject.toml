@@ -1,0 +1,16 @@
+[project]
+name = "manga-ai-models"
+version = "0.1.0"
+description = "Export ONNX INT8 models for manga OCR and text detection"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "fugashi>=1.5.2",
+    "onnx>=1.20.1",
+    "onnxruntime>=1.24.1",
+    "tokenizers>=0.22.2",
+    "torch>=2.10.0",
+    "transformers>=4.0.0,<5.0",
+    "ultralytics>=8.4.13",
+    "unidic-lite>=1.0.8",
+]
