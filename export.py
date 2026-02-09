@@ -17,6 +17,7 @@ Usage:
 """
 
 import os
+import shutil
 import torch
 from huggingface_hub import hf_hub_download
 from onnxruntime.quantization import quantize_dynamic, QuantType
@@ -197,6 +198,7 @@ def main():
     tokenizer = AutoTokenizer.from_pretrained("kha-white/manga-ocr-base")
     tokenizer.save_pretrained("tmp")
     os.rename("tmp/vocab.txt", "output/vocab.txt")
+    shutil.rmtree("tmp")
 
 
 if __name__ == "__main__":

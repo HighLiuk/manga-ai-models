@@ -8,6 +8,7 @@ dependencies = [
     "fugashi>=1.5.2",
     "onnx>=1.20.1",
     "onnxruntime>=1.24.1",
+    "onnxslim>=0.1.84",
     "tokenizers>=0.22.2",
     "torch>=2.10.0",
     "transformers>=4.0.0,<5.0",
